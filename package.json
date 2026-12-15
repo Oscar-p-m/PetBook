@@ -4,6 +4,8 @@
   "description": "",
   "main": "pet.js",
   "scripts": {
+    "dev":"nodemon PetBook/index.js",
+    "start": "node PetBook/index.js",
     "test": "echo \"Error: no test specified\" && exit 1"
   },
   "repository": {
@@ -19,7 +21,9 @@
   },
   "homepage": "https://github.com/Oscar-p-m/PetBook#readme",
   "dependencies": {
-    "express": "^5.3.0",
+    "express": "^5.3.0"
+  },
+  "devDependencies": {
     "nodemon": "^3.1.14"
   }
 }
