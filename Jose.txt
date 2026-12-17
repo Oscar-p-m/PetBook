@@ -1,0 +1,15 @@
+Arreglo del bug en el servidor
+    Ahora se puede arrancar el servidor desde el terminal de Visual Studio desde el directorio "Petbook" escribir:
+npm run dev
+    Esto arrancará el servidor Web
+    Desde un navegador (Chrome) Escribir:
+http://localhost:8080/Welcome
+http://localhost:8080/registro
+http://localhost:8080/login
+http://localhost:8080/inicio
+http://localhost:8080/listaMascotas
+http://localhost:8080/anyadirMascotas
+http://localhost:8080/detallesMascotas
+http://localhost:8080/Calendario
+    Aún no está implementada la ruta Opciones
+http://localhost:8080/Opciones
