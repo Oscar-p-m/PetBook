@@ -1,0 +1,3 @@
+Ideas para implementar en un futuro:
+-Hacer llamada a una API para saber el tiempo y las condiciones meteorológicas de la zona.
+-Buscar un registro de parques y zonas para mascotas para poder consultar cuales tienes cerca.
